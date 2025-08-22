@@ -1,7 +1,7 @@
 {
-  "FINGERPRINT": "google/tegu_beta/tegu:16/BP31.250610.009/13905196:user/release-keys",
+  "FINGERPRINT": "google/mustang_beta/mustang:16/BP31.250610.009/13905196:user/release-keys",
   "MANUFACTURER": "Google",
-  "MODEL": "Pixel 9a",
+  "MODEL": "Pixel 10 Pro XL",
   "SECURITY_PATCH": "2025-07-05",
   "spoofBuild": true,
   "spoofProvider": false,
